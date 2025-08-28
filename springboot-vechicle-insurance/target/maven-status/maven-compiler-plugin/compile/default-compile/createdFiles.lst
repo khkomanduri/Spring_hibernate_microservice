@@ -1,0 +1,7 @@
+com\vehicle\insurance\repository\InsuredObjectRepo.class
+com\vehicle\insurance\entity\VehicleRequest.class
+com\vehicle\insurance\response\InsuredObjectResponse.class
+com\vehicle\insurance\controller\VehicleInsuredController.class
+com\vehicle\insurance\SpringbootVechicleInsuranceApplication.class
+com\vehicle\insurance\config\InsuredObjectConfig.class
+com\vehicle\insurance\service\InsuredObjectService.class
